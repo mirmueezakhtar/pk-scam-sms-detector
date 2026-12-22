@@ -66,7 +66,7 @@ Two checks run on every message and the higher score wins.
 
 ## Results
 
-240 messages for training (120 scam, 120 normal) and 60 others that were never used for training. I wrote them myself after real patterns, with difficult normal ones: true OTPs, bank alerts, friends joking about prizes.
+240 messages for training (120 scam, 120 normal) and 60 others that were never used for training. They are written examples that follow real patterns, not real messages, with difficult normal ones: true OTPs, bank alerts, friends joking about prizes.
 
 | | precision | recall | F1 |
 |---|---:|---:|---:|
