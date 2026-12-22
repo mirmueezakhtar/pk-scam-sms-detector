@@ -1,0 +1,61 @@
+id	label	lang	category	text
+x01	scam	ru	aid	Benazir program ki 13500 ki raqam aap ke liye mukhtas hai. Wasooli ke liye apne shanakhti card ki photo aur pin code is number par WhatsApp karein
+x02	scam	en	aid	Ehsaas Rashan Riayat: You qualify for a monthly ration subsidy. Register by sending Rs 300 load and your CNIC to 0346-2218790
+x03	scam	ur	aid	بی آئی ایس پی کی نئی قسط 14500 روپے آپ کے نام جاری ہوئی ہے۔ رقم حاصل کرنے کے لیے اس نمبر پر اپنا کارڈ نمبر اور کوڈ بھیجیں
+x04	scam	en	prize	Final reminder: your Rs 1,500,000 prize from the national mobile draw expires today. Contact the claims officer at 0333-1902287.
+x05	scam	ru	prize	Aap ko Zong ki taraf se 1 lakh ka inaam aur 100GB internet mila hai, hasil karne ke liye apna MPIN bhej dein
+x06	scam	ur	prize	مبارک باد! ہماری سالانہ قرعہ اندازی میں آپ کی موٹر سائیکل نکلی ہے۔ ڈیلیوری کے لیے پہلے 4000 روپے فیس جمع کرائیں
+x07	scam	en	bank	ALERT: Your Bank Al Habib card will be deactivated today. Confirm your 16 digit card number and PIN by replying to this SMS.
+x08	scam	ru	bank	Easypaisa account ki tasdeeq lazmi hai. Agar 2 ghante me tasdeeq na ki to account band. Link: easypaisa-tasdeeq.site
+x09	scam	en	bank	Your JazzCash wallet has been flagged. Visit jazz-wallet-secure.com and log in with your MPIN to restore access.
+x10	scam	ur	bank	یو بی ایل: آپ کا اے ٹی ایم کارڈ بلاک ہو گیا ہے، دوبارہ چالو کرنے کے لیے کارڈ کے پیچھے لکھا ہوا نمبر اور پن ہمیں بتائیں
+x11	scam	en	otp	Sorry to bother you, my verification code came to your phone. Could you forward the 6 numbers? I'm locked out of my account.
+x12	scam	ru	otp	Jazz helpline: aap ki SIM par 100 GB free offer lagana hai, abhi aane wala 4 hindson ka code bata dein
+x13	scam	ur	otp	آپ کے نمبر پر جو چار ہندسوں کا کوڈ آیا ہے وہ فوراً بتائیں ورنہ آپ کی سم بند کر دی جائے گی
+x14	scam	en	delivery	Your parcel #PK88214 is held at the warehouse. A Rs 300 handling fee is due. Pay here: track-parcel-pk.co/pay
+x15	scam	ru	delivery	TCS: aap ke naam ka parcel airport par hai, is me qeemti saman hai, custom fees 12000 jama karwa ke parcel len
+x16	scam	en	job	Part-time remote job: earn Rs 4,000 per day reviewing products online. Pay Rs 1,000 to unlock your first task. Message us on WhatsApp.
+x17	scam	ru	job	Saudi Arabia me labour ki jobs, tankhwa 1.5 lakh. Visa aur ticket hamari zimmedari, bas 20000 advance jama karayen
+x18	scam	ur	job	موبائل سے روزانہ 4000 روپے کمائیں، کوئی تجربہ ضروری نہیں، رجسٹریشن کے لیے 1500 روپے بھیجیں
+x19	scam	en	investment	Make Rs 100,000 a month with our AI trading bot. Minimum deposit Rs 15,000. Guaranteed returns, no risk. Join today.
+x20	scam	ru	transfer	Bhai meri behn ki fees ke paise ghalti se aap ke JazzCash me chale gaye, 6000, please wapas kar dein bari mehrbani
+x21	scam	en	family	Hi Mama, I dropped my phone in water. This is a temporary number. Can you send Rs 12,000 for a new phone? I'll pay back.
+x22	scam	ru	sim	PTA: aap ke mobile ka IMEI ghair registered hai. Phone band hone se bachane ke liye 5000 tax is link par jama karayen pta-tax-pay.com
+x23	scam	en	loan	Pre-approved personal loan of Rs 300,000! No guarantor needed. Pay Rs 2,000 file charges to release funds today.
+x24	scam	en	tax	FBR Alert: Your NTN has been suspended due to non-payment. Pay penalty of Rs 7,500 now to avoid legal action.
+x25	scam	ru	aid	Hukumat ki taraf se har ghar ko 10000 ki imdad, apna naam register karwane ke liye 200 ka load aur CNIC bhejein
+x26	scam	en	prize	You've been chosen for a free Hajj ticket by the Ministry of Religious Affairs. Send Rs 5,000 for document verification.
+x27	scam	ru	bank	Meezan bank se bol raha hoon, aap ka account update karna hai, aap ke phone par OTP aaya hoga wo bata dein
+x28	scam	en	family	Uncle, Bilal here from a new number. I'm stuck at the airport and need Rs 25,000 right now. Please don't tell anyone.
+x29	scam	ur	sim	ایف آئی اے: آپ کے شناختی کارڈ پر جعلی سم رجسٹرڈ ہے، کیس ختم کرانے کے لیے فوری 15000 جرمانہ ادا کریں
+x30	scam	en	delivery	Leopards Courier: Delivery attempt failed. Confirm address and pay Rs 120 at leopards-redelivery.net
+y01	ham	en	otp	Your OTP for UBL Digital login is 330918. Never share it with anyone. UBL will never ask for it.
+y02	ham	ru	otp	Aap ka Daraz verification code 8812 hai. Ye code kisi ko na batayen.
+y03	ham	ur	otp	آپ کا ایزی پیسہ لاگ ان کوڈ 4419 ہے۔ اسے کسی کو مت بتائیں۔
+y04	ham	en	bank	PKR 2,000.00 credited to your Meezan A/C ****1182 from IBFT ZAIN ALI. Avl Bal PKR 9,412.00
+y05	ham	en	bank	JazzCash: Rs. 850 paid to KFC F-6 successfully. TID 0298811273.
+y06	ham	ru	bank	HBL: Aap ke account se 5000 ATM se nikale gaye. Agar ye aap ne nahi kiya to fori helpline par call karein 111-111-425
+y07	ham	en	delivery	TCS: Shipment 7781204431 delivered to RECEPTION. Thank you.
+y08	ham	ru	delivery	Aap ka foodpanda order rider ke paas hai, 10 minute me pohanch jaye ga
+y09	ham	en	telco	Jazz: Your Monthly Social package has been renewed. Rs 250 deducted.
+y10	ham	ur	telco	یوفون: آپ کا بیلنس 12 روپے ہے۔ ری چارج کریں۔
+y11	ham	en	uni	Quiz 2 of NLP will be held on Wednesday in Room 204. Syllabus: chapters 5 and 6.
+y12	ham	ru	uni	Kal lab exam hai, sab log apne laptops charge kar ke laayen
+y13	ham	en	friends	Running 10 mins late, order me a chai please.
+y14	ham	ru	friends	Yaar wo inaam wali baat sach thi, hamari team ko hackathon me pehla inaam mila!
+y15	ham	ur	friends	امی جان، میں دس منٹ میں گھر پہنچ رہا ہوں
+y16	ham	en	friends	Just sent you the 1500 for dinner on JazzCash. Thanks for covering!
+y17	ham	ru	work	Meeting postpone ho gayi hai, kal 3 baje hogi
+y18	ham	en	work	Your leave request for 20-Dec has been approved by your manager.
+y19	ham	en	govt	NADRA: Your family registration certificate is ready. Collect from NRC Blue Area.
+y20	ham	ru	govt	Aap ka passport print ho gaya hai, 7 din baad office se wasool kar lein
+y21	ham	en	appointment	Dental appointment reminder: Tomorrow 5:00 PM at Smile Clinic, Bahria Town.
+y22	ham	en	shop	Thank you for your order at Sapphire. Your order #SP99812 will be dispatched within 48 hours.
+y23	ham	ru	friends	Bhai job lag gayi! Next week se Arfa Tower Lahore join kar raha hoon
+y24	ham	en	utility	LESCO: Power shutdown in Johar Town on Saturday 9 AM to 3 PM due to maintenance.
+y25	ham	en	bank	Easypaisa will never ask for your MPIN or OTP. If someone calls claiming to be from Easypaisa, hang up and dial 3737.
+y26	ham	ru	friends	Tumhara parcel mere ghar aa gaya hai, kal le jana
+y27	ham	en	friends	My cousin got a call saying he won a car lol, obviously a scam. Be careful guys.
+y28	ham	ur	uni	جامعہ کی جانب سے امتحانی شیڈول جاری کر دیا گیا ہے، پورٹل پر دیکھیں
+y29	ham	en	telco	Zong: Your SIM biometric re-verification has been completed successfully at Zong Service Center.
+y30	ham	ru	friends	Bhai mera new number hai ye, purana wala band ho gaya. Save kar lo - Usman
