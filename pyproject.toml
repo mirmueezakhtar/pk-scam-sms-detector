@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pk-scam-sms-detector"
+version = "1.0.0"
+description = "Detects scam SMS common in Pakistan in English, Urdu and Roman Urdu"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mir Mueez Akhtar" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["scam", "sms", "urdu", "roman-urdu", "classification"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "scikit-learn>=1.4"]
+
+[project.scripts]
+pk-scam-sms-detector = "pk_scam_sms_detector.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mirmueezakhtar/pk-scam-sms-detector"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.txt", "*.tsv", "*.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
